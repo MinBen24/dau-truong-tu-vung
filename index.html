@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Đấu Trường Số Nguyên</title>
+<title>Đấu Trường Ôn Tập</title>
 <script>
 // ==================== CHỈNH GAME TẠI ĐÂY ====================
 // Nhân bản file, đổi id, tên và bộ câu hỏi bên dưới để tạo game mới.
@@ -12,8 +12,8 @@
 // Dùng format: 'vocabulary' để tạo game Anh–Việt, với mỗi dòng là từ hoặc câu tiếng Anh - nghĩa tiếng Việt.
 const GAME_CONFIG = {
   id: 'toan-6-so-nguyen-linh-thu',
-  title: 'Đấu Trường Số Nguyên',
-  highlight: 'Số Nguyên',
+  title: 'Đấu Trường Ôn Tập',
+  highlight: 'Ôn Tập',
   subject: 'Toán lớp 6',
   intro: 'Ôn số nguyên lớp 6. Chọn đáp án đúng để tung tuyệt chiêu!',
   format: 'quiz',
@@ -256,7 +256,7 @@ body.quiz #card .opt .t { overflow-wrap: anywhere; }
   <!-- MENU -->
   <div id="menu">
     <div id="hero">
-      <h1>Đấu Trường<br><em>Từ Vựng</em></h1>
+      <h1>Đấu Trường<br><em>Ôn Tập</em></h1>
       <p>Trả lời đúng để tung phép, trả lời sai thì ăn đòn</p>
     </div>
     <section class="panel paper" aria-label="Thiết lập trò chơi">
@@ -463,7 +463,7 @@ body.quiz #card .opt .t { overflow-wrap: anywhere; }
    ===================================================================== */
 const $ = s => document.querySelector(s);
 let isQuiz = GAME_CONFIG.format === 'quiz';
-const VOCAB_CFG = { title: 'Đấu Trường Từ Vựng', highlight: 'Từ Vựng', subject: 'Tiếng Anh', intro: 'Trả lời đúng để tung phép, trả lời sai thì ăn đòn' };
+const VOCAB_CFG = { title: 'Đấu Trường Ôn Tập', highlight: 'Ôn Tập', subject: 'Tiếng Anh', intro: 'Trả lời đúng để tung phép, trả lời sai thì ăn đòn' };
 const TCFG = () => isQuiz ? GAME_CONFIG : VOCAB_CFG;
 const storageKey = part => `arena:${GAME_CONFIG.id}:${part}`;
 const lessonKey = () => isQuiz ? storageKey('lesson') : storageKey('lesson-vocab');
